@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية - شجرة العائلة | Privacy Policy - Family Tree</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.8;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #5C9B8B 0%, #4A8A7A 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+
+        .lang-switch {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #eee;
+        }
+
+        .lang-btn {
+            padding: 10px 30px;
+            border: 2px solid #5C9B8B;
+            background: white;
+            color: #5C9B8B;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.3s ease;
+        }
+
+        .lang-btn.active {
+            background: #5C9B8B;
+            color: white;
+        }
+
+        .lang-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(92, 155, 139, 0.3);
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+            padding-bottom: 35px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .section h2 {
+            color: #5C9B8B;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2::before {
+            content: '';
+            width: 4px;
+            height: 25px;
+            background: #5C9B8B;
+            border-radius: 2px;
+        }
+
+        .section p, .section li {
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .section ul {
+            padding-right: 25px;
+            padding-left: 25px;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #e8f5f1 0%, #d4ede6 100%);
+            border-right: 4px solid #5C9B8B;
+            border-left: 4px solid #5C9B8B;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .highlight-box p {
+            color: #2d5a4e;
+            font-weight: 500;
+        }
+
+        .contact-box {
+            background: #5C9B8B;
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .contact-box h3 {
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .contact-box a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2em;
+            display: inline-block;
+            padding: 10px 25px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-box a:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        [dir="ltr"] .section h2::before {
+            order: -1;
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            .section h2 {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1 id="main-title">سياسة الخصوصية</h1>
+                <p id="app-name">تطبيق شجرة العائلة</p>
+            </div>
+
+            <div class="lang-switch">
+                <button class="lang-btn active" onclick="switchLang('ar')">العربية</button>
+                <button class="lang-btn" onclick="switchLang('en')">English</button>
+            </div>
+
+            <!-- Arabic Content -->
+            <div id="content-ar" class="content">
+                <div class="section">
+                    <h2>مقدمة</h2>
+                    <p>مرحباً بكم في تطبيق شجرة العائلة. نحن نلتزم بحماية خصوصيتكم وبياناتكم الشخصية. توضح هذه السياسة كيفية تعاملنا مع معلوماتكم.</p>
+
+                    <div class="highlight-box">
+                        <p>جميع بياناتكم تُخزّن محلياً على جهازكم فقط ولا تُرسل إلى أي خوادم خارجية.</p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>جمع البيانات</h2>
+                    <div class="highlight-box">
+                        <p>نحن لا نجمع أي بيانات من خلال التطبيق. لا يتم إرسال أي معلومات إلى خوادمنا أو أي جهة خارجية.</p>
+                    </div>
+                    <p>التطبيق يستخدم البيانات التالية ويخزنها محلياً على جهازكم فقط:</p>
+                    <ul>
+                        <li><strong>أسماء أفراد العائلة:</strong> الأسماء التي تدخلونها لبناء شجرة العائلة</li>
+                        <li><strong>هيكل الشجرة:</strong> العلاقات بين أفراد العائلة (آباء وأبناء)</li>
+                        <li><strong>إعدادات التطبيق:</strong> تفضيلات اللغة والمظهر</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>كيف نستخدم بياناتكم</h2>
+                    <p>البيانات المخزنة محلياً تُستخدم فقط للأغراض التالية:</p>
+                    <ul>
+                        <li>عرض وتنظيم شجرة العائلة الخاصة بكم</li>
+                        <li>حفظ تفضيلات التطبيق واللغة</li>
+                        <li>تمكين ميزة مشاركة أسماء أفراد العائلة</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>تخزين البيانات</h2>
+                    <p>جميع بياناتكم تُخزّن محلياً على جهازكم فقط. لا يتم إرسال أي بيانات إلى خوادم خارجية أو أطراف ثالثة.</p>
+                    <div class="highlight-box">
+                        <p>التطبيق يعمل بشكل كامل دون اتصال بالإنترنت. بياناتكم تبقى على جهازكم فقط.</p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>الأذونات المطلوبة</h2>
+                    <p>لا يتطلب التطبيق أي أذونات خاصة. التطبيق يعمل بالكامل دون الحاجة للوصول إلى:</p>
+                    <ul>
+                        <li>الكاميرا أو معرض الصور</li>
+                        <li>الموقع الجغرافي</li>
+                        <li>جهات الاتصال</li>
+                        <li>الإنترنت (التطبيق يعمل دون اتصال)</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>مشاركة البيانات</h2>
+                    <p>لا نشارك بياناتكم مع أي أطراف ثالثة. عند استخدام ميزة المشاركة، يمكنكم مشاركة أسماء أفراد العائلة نصياً عبر التطبيقات المثبتة على جهازكم، وهذا يتم بإرادتكم الكاملة.</p>
+                </div>
+
+                <div class="section">
+                    <h2>أمان البيانات</h2>
+                    <p>نحرص على أمان بياناتكم من خلال:</p>
+                    <ul>
+                        <li>تخزين البيانات محلياً على جهازكم فقط</li>
+                        <li>عدم جمع أي بيانات على خوادم خارجية</li>
+                        <li>استخدام تقنيات التخزين الآمنة في نظام التشغيل</li>
+                    </ul>
+                </div>
+
+
+                <div class="section">
+                    <h2>حقوقكم</h2>
+                    <p>لديكم الحق في:</p>
+                    <ul>
+                        <li>حذف جميع بياناتكم من التطبيق في أي وقت</li>
+                        <li>إلغاء تثبيت التطبيق مما يحذف جميع البيانات المخزنة</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>خصوصية الأطفال</h2>
+                    <p>التطبيق مناسب لجميع الأعمار. لا نجمع معلومات شخصية من الأطفال بشكل منفصل. جميع البيانات تُخزّن محلياً تحت إشراف المستخدم.</p>
+                </div>
+
+                <div class="section">
+                    <h2>التغييرات على هذه السياسة</h2>
+                    <p>قد نقوم بتحديث سياسة الخصوصية من وقت لآخر. سيتم إعلامكم بأي تغييرات جوهرية من خلال تحديث التطبيق.</p>
+                    <p><strong>آخر تحديث:</strong> ديسمبر 2025</p>
+                </div>
+
+                <div class="contact-box">
+                    <h3>تواصل معنا</h3>
+                    <p>لأي استفسارات حول سياسة الخصوصية:</p>
+                    <a href="mailto:familytreeapp33@gmail.com">familytreeapp33@gmail.com</a>
+                </div>
+            </div>
+
+            <!-- English Content -->
+            <div id="content-en" class="content hidden">
+                <div class="section">
+                    <h2>Introduction</h2>
+                    <p>Welcome to Family Tree app. We are committed to protecting your privacy and personal data. This policy explains how we handle your information.</p>
+
+                    <div class="highlight-box">
+                        <p>All your data is stored locally on your device only and is never sent to any external servers.</p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Data Collection</h2>
+                    <div class="highlight-box">
+                        <p>We do not collect any data through the app. No information is sent to our servers or any third party.</p>
+                    </div>
+                    <p>The app uses the following data and stores it locally on your device only:</p>
+                    <ul>
+                        <li><strong>Family member names:</strong> Names you enter to build the family tree</li>
+                        <li><strong>Tree structure:</strong> Relationships between family members (fathers and sons)</li>
+                        <li><strong>App settings:</strong> Language and theme preferences</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>How We Use Your Data</h2>
+                    <p>Data stored locally is used only for the following purposes:</p>
+                    <ul>
+                        <li>Display and organize your family tree</li>
+                        <li>Save app and language preferences</li>
+                        <li>Enable sharing family member names</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Data Storage</h2>
+                    <p>All your data is stored locally on your device only. No data is sent to external servers or third parties.</p>
+                    <div class="highlight-box">
+                        <p>The app works completely offline. Your data stays on your device only.</p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Required Permissions</h2>
+                    <p>The app does not require any special permissions. The app works completely without needing access to:</p>
+                    <ul>
+                        <li>Camera or photo library</li>
+                        <li>Location</li>
+                        <li>Contacts</li>
+                        <li>Internet (the app works offline)</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Data Sharing</h2>
+                    <p>We do not share your data with any third parties. When using the sharing feature, you can share family member names as text through apps installed on your device, and this is done entirely at your discretion.</p>
+                </div>
+
+                <div class="section">
+                    <h2>Data Security</h2>
+                    <p>We ensure the security of your data by:</p>
+                    <ul>
+                        <li>Storing data locally on your device only</li>
+                        <li>Not collecting any data on external servers</li>
+                        <li>Using secure storage technologies of the operating system</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Your Rights</h2>
+                    <p>You have the right to:</p>
+                    <ul>
+                        <li>Delete all your data from the app at any time</li>
+                        <li>Uninstall the app which will delete all stored data</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Children's Privacy</h2>
+                    <p>The app is suitable for all ages. We do not collect personal information from children separately. All data is stored locally under user supervision.</p>
+                </div>
+
+                <div class="section">
+                    <h2>Changes to This Policy</h2>
+                    <p>We may update the privacy policy from time to time. You will be notified of any significant changes through app updates.</p>
+                    <p><strong>Last updated:</strong> December 2025</p>
+                </div>
+
+                <div class="contact-box">
+                    <h3>Contact Us</h3>
+                    <p>For any questions about the privacy policy:</p>
+                    <a href="mailto:familytreeapp33@gmail.com">familytreeapp33@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p>© 2025 Family Tree App. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            const html = document.documentElement;
+            const arContent = document.getElementById('content-ar');
+            const enContent = document.getElementById('content-en');
+            const mainTitle = document.getElementById('main-title');
+            const appName = document.getElementById('app-name');
+            const buttons = document.querySelectorAll('.lang-btn');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            if (lang === 'ar') {
+                html.setAttribute('lang', 'ar');
+                html.setAttribute('dir', 'rtl');
+                arContent.classList.remove('hidden');
+                enContent.classList.add('hidden');
+                mainTitle.textContent = 'سياسة الخصوصية';
+                appName.textContent = 'تطبيق شجرة العائلة';
+                buttons[0].classList.add('active');
+            } else {
+                html.setAttribute('lang', 'en');
+                html.setAttribute('dir', 'ltr');
+                arContent.classList.add('hidden');
+                enContent.classList.remove('hidden');
+                mainTitle.textContent = 'Privacy Policy';
+                appName.textContent = 'Family Tree App';
+                buttons[1].classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
